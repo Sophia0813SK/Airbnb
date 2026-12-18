@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "Link": {
+      "reviewVersion": 2,
+      "reviewer": "Sophia",
+      "source": {
+        "kind": "spec",
+        "ref": "components.baseline.json#Link"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, Inline, Disabled, External, Matrix; appearance:true, pointer:true, keyboard:true, api:false; /",
+      "reviewedAt": "2026-12-17T16:09:17.938Z",
+      "note": "/",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "api",
+          "passed": false
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src\\components\\Link\\Link.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Inline",
+          "file": "src\\components\\Link\\Link.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Disabled",
+          "file": "src\\components\\Link\\Link.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "External",
+          "file": "src\\components\\Link\\Link.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Link\\Link.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "rejected",
+        "codeHash": "6b438dbfa9b2754bc5f64b9692c889d17186aa6db40486a1fe79f3c1ba592b07",
+        "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "rejected",
+        "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
+      }
+    },
+    "Button": {
+      "reviewVersion": 2,
+      "reviewer": "Sophia",
+      "source": {
+        "kind": "spec",
+        "ref": "components.baseline.json#Button"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Primary, Secondary, Outline, Tertiary, HasIcon, Matrix; appearance:true, pointer:true, keyboard:true, api:false; nothing",
+      "reviewedAt": "2026-12-17T09:22:27.747Z",
+      "note": "nothing",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "api",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Primary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Secondary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Outline",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Tertiary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "HasIcon",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "f4adbcecdd0616b2012ca44e42f199060984dcbd8287308dfec7edb294c1fd5b",
+        "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
+      }
+    }
+  },
+  "history": [
+    {
+      "component": "Link",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Sophia",
+        "source": {
+          "kind": "spec",
+          "ref": "components.baseline.json#Link"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default, Inline, Disabled, External, Matrix; appearance:true, pointer:true, keyboard:true, api:false; no",
+        "reviewedAt": "2026-12-16T19:58:44.525Z",
+        "note": "no",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "api",
+            "passed": false
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Inline",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Disabled",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "External",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "rejected",
+          "codeHash": "6b438dbfa9b2754bc5f64b9692c889d17186aa6db40486a1fe79f3c1ba592b07",
+          "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "rejected",
+          "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
+        }
+      }
+    },
+    {
+      "component": "Link",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Sophia",
+        "source": {
+          "kind": "spec",
+          "ref": "components.baseline.json#Link"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default, Inline, Disabled, External, Matrix; appearance:true, pointer:true, keyboard:true, api:false; nothing",
+        "reviewedAt": "2026-12-16T20:07:32.844Z",
+        "note": "nothing",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "api",
+            "passed": false
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Inline",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Disabled",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "External",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "rejected",
+          "codeHash": "6b438dbfa9b2754bc5f64b9692c889d17186aa6db40486a1fe79f3c1ba592b07",
+          "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "rejected",
+          "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
+        }
+      }
+    },
+    {
+      "component": "Link",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Sophia",
+        "source": {
+          "kind": "spec",
+          "ref": "components.baseline.json#Link"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default, Inline, Disabled, External, Matrix; appearance:true, pointer:true, keyboard:true, api:false; nothing",
+        "reviewedAt": "2026-12-16T20:10:03.733Z",
+        "note": "nothing",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "api",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Inline",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Disabled",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "External",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Link\\Link.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "6b438dbfa9b2754bc5f64b9692c889d17186aa6db40486a1fe79f3c1ba592b07",
+          "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+.page-Booking {
+  display: flex;
+  flex-direction: column;
+}
+.page-Booking__reservation-summary {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: calc(var(--spacing) * 12);
+}

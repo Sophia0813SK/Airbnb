@@ -1,0 +1,9 @@
+.page-Listing {
+  display: flex;
+  flex-direction: column;
+}
+.page-Listing__listing-info {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: calc(var(--spacing) * 12);
+}

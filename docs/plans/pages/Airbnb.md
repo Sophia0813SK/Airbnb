@@ -1,7 +1,7 @@
 ---
 kind: page
 site: Airbnb
-revision: 4
+revision: 11
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/Listing.png; my-website/figma/Booking.png
 facts_complete: true
@@ -16,50 +16,50 @@ open_questions: 0
   "locale": "en",
   "catalog": {
     "Button": {
-      "codeHash": "f4adbcecdd0616b2012ca44e42f199060984dcbd8287308dfec7edb294c1fd5b",
-      "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeHash": "c08f05ffb88e39fd5c8a4dc662abe12a530c0549c793f12aa23e825629c0d26a",
+      "cssHash": "d0b00eb69004d8d44e1e4a9e4163b675aa6320c5791a55b4deb8b10556cdf233",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
     },
     "Card": {
-      "codeHash": "ef6d57c851fb8fa9a6f78865a19ab7619a1e2ef8ddd816866a2ec1dd76ee85b9",
-      "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeHash": "cdecb7f6d857a78c7c30b8278bff36d8f0eb9ea4a8d75d8b71a4fc8cb9f237c2",
+      "cssHash": "db260cfd6314bb3b2086a27bc248be8e789b87eb57c2efc6fa5dfa276beb7a08",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
     },
     "Link": {
-      "codeHash": "6b438dbfa9b2754bc5f64b9692c889d17186aa6db40486a1fe79f3c1ba592b07",
-      "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
+      "codeHash": "9f173f62eeda46e00879a04169e253ca60ed733bdb9a40abd07a84319c6b7206",
+      "cssHash": "b366b4d82603603d34e33c7733be2185ef0f163c1b6da7f22616a14a7a9b48bc",
+      "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894",
       "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
     },
     "RadioButton": {
-      "codeHash": "274e8a0a36db07b961c4a386d60dcf346e6f9908b02194f46a47fd857db7ff41",
-      "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeHash": "ee5ee3f7c7df2dc195275c28ed8dd3362d881e0b747ef648a32e658f8560b53b",
+      "cssHash": "c90a941dc80141a4087e87014e83aff99869ce726e870b0f5cd5592cbdff3fec",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
     },
     "Search": {
-      "codeHash": "8429984139f9a9489e26a88bfa141e705f694d94b87fd71244fc0a1f64fe70c0",
-      "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
+      "codeHash": "3585ebc4d94cf7b76f9482c4572b3b841e078b7f97db9d48947d18b17240eb39",
+      "cssHash": "5310513f302f1713ef92aef04c8ca68982d09bd07d96bf9a38725cf8ec05da77",
+      "dependencyHash": "0778067baa81a2b6b636b15bcb6f7db028bd535a783ef1ededc6fbf5c9485e3a",
       "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
     },
     "Text": {
-      "codeHash": "0d57b4694c36106cdeb5922d75c0b7af024f92b3e914df98e27d82a34a50076c",
-      "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeHash": "6a4988876058e71f062874b336212e9d0be9833fcec2949a77409f5818013fd7",
+      "cssHash": "3324044cee78fc329d9cb2df9e9a6eeb153eef8c25f168a79ff797f875a43b5d",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
     },
     "TextInput": {
-      "codeHash": "a53684a91cb4dea601b94f05217fca41ff6e2d605a0b530ed7637169347f819e",
-      "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeHash": "ea7aa66f550dfb462c51c3a8bba93d44925e424fd360d5579c01af4550d4561d",
+      "cssHash": "390cc18d732cd02b6ca7808d86443abf2c24fc98af785fbd95a03823aeab00b2",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
     },
     "Tile": {
-      "codeHash": "5bf8113236a9e88e3cc73241561ecf54bced73f6ba281ebd3cbca29cfbe1f7e4",
-      "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeHash": "e24b336b4990f4656b9fedfa1383c65fbcc844a9fb4b6c9576c814876150ec51",
+      "cssHash": "8f1cc36dcd38fcae79b9245961b46325495f46df43e1f0fd7792fb79f8e33140",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "282a2dfb1c1f7b0a47cdb43f2d9175af4fc448c94e4e608fc1a00726bce6e379"
     }
@@ -136,12 +136,6 @@ open_questions: 0
               "component": "Search",
               "props": {
                 "placeholder": "Search destinations"
-              },
-              "bindings": {
-                "onSearch": {
-                  "name": "handleSearch",
-                  "purpose": "Navigate to /search with location query"
-                }
               },
               "states": [
                 "default"
@@ -301,7 +295,7 @@ open_questions: 0
               "id": "city-links",
               "component": "Link",
               "props": {
-                "href": "/search?location=Washington"
+                "href": "/search"
               },
               "children": [
                 "Washington"
@@ -333,13 +327,12 @@ open_questions: 0
       "layout": {
         "root": {
           "display": "flex",
-          "flexDirection": "column",
-          "minHeight": "100vh"
+          "flex-direction": "column"
         },
         "listings": {
           "display": "grid",
-          "gridTemplateColumns": "repeat(3, 1fr)",
-          "gap": "calc(var(--spacing) * 6)"
+          "grid-template-columns": "repeat(4, 1fr)",
+          "gap": "calc(var(--spacing) * 5)"
         }
       },
       "media": []
@@ -466,12 +459,11 @@ open_questions: 0
       "layout": {
         "root": {
           "display": "flex",
-          "flexDirection": "column",
-          "minHeight": "100vh"
+          "flex-direction": "column"
         },
         "results": {
           "display": "grid",
-          "gridTemplateColumns": "repeat(3, 1fr)",
+          "grid-template-columns": "repeat(3, 1fr)",
           "gap": "calc(var(--spacing) * 6)"
         }
       },
@@ -843,12 +835,11 @@ open_questions: 0
       "layout": {
         "root": {
           "display": "flex",
-          "flexDirection": "column",
-          "minHeight": "100vh"
+          "flex-direction": "column"
         },
         "listing-info": {
           "display": "grid",
-          "gridTemplateColumns": "2fr 1fr",
+          "grid-template-columns": "2fr 1fr",
           "gap": "calc(var(--spacing) * 12)"
         }
       },
@@ -1175,12 +1166,11 @@ open_questions: 0
       "layout": {
         "root": {
           "display": "flex",
-          "flexDirection": "column",
-          "minHeight": "100vh"
+          "flex-direction": "column"
         },
         "reservation-summary": {
           "display": "grid",
-          "gridTemplateColumns": "2fr 1fr",
+          "grid-template-columns": "2fr 1fr",
           "gap": "calc(var(--spacing) * 12)"
         }
       },

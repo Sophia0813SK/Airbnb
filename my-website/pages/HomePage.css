@@ -1,0 +1,9 @@
+.page-Home {
+  display: flex;
+  flex-direction: column;
+}
+.page-Home__listings {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: calc(var(--spacing) * 5);
+}

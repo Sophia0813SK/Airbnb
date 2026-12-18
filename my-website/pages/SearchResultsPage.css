@@ -1,0 +1,9 @@
+.page-SearchResults {
+  display: flex;
+  flex-direction: column;
+}
+.page-SearchResults__results {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(var(--spacing) * 6);
+}

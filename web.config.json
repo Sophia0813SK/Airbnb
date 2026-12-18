@@ -1,7 +1,1 @@
-{
-  "schema_version": 1,
-  "entry": null,
-  "title": null,
-  "locale": "en",
-  "routes": []
-}
+{"schema_version":2,"title":"Airbnb — Stay","locale":"en","pages":[{"name":"Home","path":"/","entry":"my-website/pages/HomePage.tsx","title":"Stay"},{"name":"SearchResults","path":"/search","entry":"my-website/pages/SearchResultsPage.tsx","title":"Search results"},{"name":"Listing","path":"/listing","entry":"my-website/pages/ListingPage.tsx","title":"Listing"},{"name":"Booking","path":"/booking","entry":"my-website/pages/BookingPage.tsx","title":"Confirm and pay"}],"routes":["/","/search","/listing","/booking"]}
